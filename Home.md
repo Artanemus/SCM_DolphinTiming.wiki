@@ -40,11 +40,12 @@ For three watch times per lane, a deviation from the average of the three could 
 
 First select manual mode.
 
-To manually enter a race-time for a lane CNTRL-LMB the race-time cell. A dialogue appears asking you to enter a race-time. Then press ok. When manual race-time is being used, an icon is displayed in the race-time cell.
+To manually enter a race-time for a lane CNTRL-LMB the race-time cell. A dialogue appears asking you to enter a race-time. Then press ok. When manual race-time is enabled, an icon is displayed in the race-time cell.
 
-To exit the manual mode perform another CNTRL-LMB. The Automatic calculated race-time will be restored.  
+To exit the manual mode perform another CNTRL-LMB. The system calculated race-time (for manual mode) will be restored.  
 
 ### Pop-Up Menus in the DT Grid.
+
 A context sensitive RMB pop-menu is available with commands like 'manually enter race-time', etc. 
 
    
