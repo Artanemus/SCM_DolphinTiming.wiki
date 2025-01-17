@@ -1,6 +1,6 @@
 # Welcome to the 'totally unorganized' SCM_DolphinTiming wiki!
 
-## Scratch Notes. 
+## Random Notes. 
 
 These notes will later be organized and placed in the appropriate page.
 
@@ -36,8 +36,15 @@ The 'Accepted Deviation' is found in the preference dialogue and by default is 0
 
 For three watch times per lane, a deviation from the average of the three could be calculated to qualify timekeeper watch times. To my knowledge Dolphin Timing doesn't perform this type of validation - so it hasn't been done here. (What do you think?) 
 
-To manually enter a race-time for a lane ::  SHIFT-CNTRL-LMB the race-time cell. A dialogue appears asking you to enter a race-time. To exit this mode perform another SHIFT-CNTRL-LMB.  When manual race-time is being used, an icon is displayed in the race-time cell.
+### How to manually enter a race-time.
 
+First select manual mode.
+
+To manually enter a race-time for a lane CNTRL-LMB the race-time cell. A dialogue appears asking you to enter a race-time. Then press ok. When manual race-time is being used, an icon is displayed in the race-time cell.
+
+To exit the manual mode perform another CNTRL-LMB. The Automatic calculated race-time will be restored.  
+
+### Pop-Up Menus in the DT Grid.
 A context sensitive RMB pop-menu is available with commands like 'manually enter race-time', etc. 
 
    
